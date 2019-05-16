@@ -29,7 +29,7 @@ for n in ds.n_H2:
     label = f'{n.values:.0e} cm^-3'
     ax.plot(freq, T_ex, '.-', label=label)
 
-ax.set_title(f'Excitation temperature of CS')
+ax.set_title('Excitation temperature of CS')
 ax.set_xlabel('Transition')
 ax.set_ylabel('T_ex (K)')
 ax.set_xticks(freq[::3])
