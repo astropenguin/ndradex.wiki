@@ -1,3 +1,11 @@
+## TL;DR
+
+```python
+import ndradex
+import numpy as np
+import matplotlib.pyplot as plt
+```
+
 ## Excitation temperature
 
 ### Calculation
